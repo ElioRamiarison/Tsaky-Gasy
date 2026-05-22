@@ -1,0 +1,151 @@
+body {
+  padding: 0%;
+  margin: 0%;
+  background-color: #ffd;
+}
+
+.tr {
+  color: rgb(209, 20, 20);
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+}
+.bam {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.tr .B p a {
+  color: black;
+  margin: 2rem;
+  font-family: sans-serif;
+}
+.tr .B p a:hover {
+  color: rgb(191, 92, 0);
+}
+/* responsive soratraaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa */
+
+@media screen and (max-width: 519px) {
+  .tr h1 {
+    font-size: 15px;
+  }
+  .tr .B p a {
+    margin: 0.5rem;
+    font-size: 0.6rem;
+  }
+}
+
+/* #volohany {
+    border: 1px solid red;
+  
+    justify-content: center;
+    align-items: center;
+  } */
+
+#faharoa {
+  /* border: 1px solid red; */
+  margin-top: 7rem;
+}
+/* #fahatelo {
+    border: 1px solid red;
+    margin-top: 3rem;
+  } */
+.A1 {
+  display: flex;
+  /* justify-content: center; */
+  align-items: center;
+  justify-content: space-around;
+  /* width: 95%; */
+  flex-wrap: wrap;
+}
+
+.paty01:hover {
+  transform: scale(1.1);
+  transition: 0.5s;
+}
+
+.paty1 .paty02 h2 {
+  /* color: rgb(3, 0, 25); */
+  color: rgb(137, 43, 0);
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  font-family: "Segoe UI", sans-serif;
+  font-size: 1.4rem;
+  /* border: 1px solid rgb(0, 0, 0); */
+}
+.paty1 .paty02 p {
+  color: rgb(0, 0, 0);
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  font-family: sans-serif;
+}
+.paty1 .paty02 button {
+  color: rgb(0, 0, 0);
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  background-color: rgb(137, 43, 0);
+  border: none;
+  padding: 3px 5px;
+  border-radius: 5px;
+  font-size: 16px;
+  width: 8rem;
+  margin-left: 5rem;
+}
+a {
+  list-style-type: none;
+  text-decoration: none;
+  color: #ffff;
+}
+
+.paty1 {
+  /* border: 1px solid; */
+  padding: 10px 20px;
+  box-shadow: 1px 1px 1px 3px rgba(220, 223, 236, 0.404);
+  border-radius: 5px;
+}
+
+/* responsiveeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+  */
+
+@media screen and (max-width: 964px) {
+  .paty1 {
+    width: 10rem;
+  }
+  .paty01 img {
+    width: 10rem;
+  }
+  .paty02 {
+    justify-content: center;
+    align-items: center;
+  }
+  .paty1 .paty02 h2 {
+    font-size: 1rem;
+  }
+  .paty1 .paty02 p {
+    font-size: small;
+  }
+  .paty1 .paty02 button {
+    font-size: 14px;
+  }
+  .paty1 .paty02 button {
+    margin-left: 1rem;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    text-align: center;
+  }
+  .ako a {
+    padding: 2rem 2rem;
+    font-size: 10px;
+  }
+}
+
+@media screen and (max-width: 368px) {
+  .paty1 {
+    margin-top: 1.3rem;
+  }
+}
